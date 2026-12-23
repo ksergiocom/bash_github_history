@@ -7,3 +7,5 @@ Existen soluciones mas chulas ya hechas. He querido hacer este proyecto a mano p
 ![ss](ss.png)
 ![hist](hist.png)
 
+![ss2](ss2.png)
+![hist2](hist2.png)
